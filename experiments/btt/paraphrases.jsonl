@@ -1,0 +1,4 @@
+{"instance_id": "BTT_01", "paraphrase": "The authors’ Block Tensor-Train construction includes Monarch matrices as a special case.", "checked_by": "Codex (AI only)", "semantic_equivalence_checked": true}
+{"instance_id": "BTT_02", "paraphrase": "On ImageNet-1k, BTT can match the validation performance of dense ViT-S/32 using up to 3.8 times fewer training FLOPs.", "checked_by": "Codex (AI only)", "semantic_equivalence_checked": true}
+{"instance_id": "BTT_03", "paraphrase": "For the GPT-2 model in the experiment, normalizing the weights both stabilizes final-layer activations and lowers validation loss.", "checked_by": "Codex (AI only)", "semantic_equivalence_checked": true}
+{"instance_id": "BTT_05", "paraphrase": "When the FLOPs for the language-model head are excluded, dense GPT-2 and BTT GPT-2 obtain comparable validation performance at a given compute cost.", "checked_by": "Codex (AI only)", "semantic_equivalence_checked": true}
