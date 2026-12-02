@@ -1,0 +1,8 @@
+{"source_instance_id": "BTT_01", "variant_instance_id": "BTT_01_paraphrase", "transformation": "claim_paraphrase", "semantic_equivalence_checked": true, "checked_by": "Codex (AI only)"}
+{"source_instance_id": "BTT_01", "variant_instance_id": "BTT_01_format", "transformation": "article_format", "semantic_equivalence_checked": true, "checked_by": "whitespace_invariant"}
+{"source_instance_id": "BTT_02", "variant_instance_id": "BTT_02_paraphrase", "transformation": "claim_paraphrase", "semantic_equivalence_checked": true, "checked_by": "Codex (AI only)"}
+{"source_instance_id": "BTT_02", "variant_instance_id": "BTT_02_format", "transformation": "article_format", "semantic_equivalence_checked": true, "checked_by": "whitespace_invariant"}
+{"source_instance_id": "BTT_03", "variant_instance_id": "BTT_03_paraphrase", "transformation": "claim_paraphrase", "semantic_equivalence_checked": true, "checked_by": "Codex (AI only)"}
+{"source_instance_id": "BTT_03", "variant_instance_id": "BTT_03_format", "transformation": "article_format", "semantic_equivalence_checked": true, "checked_by": "whitespace_invariant"}
+{"source_instance_id": "BTT_05", "variant_instance_id": "BTT_05_paraphrase", "transformation": "claim_paraphrase", "semantic_equivalence_checked": true, "checked_by": "Codex (AI only)"}
+{"source_instance_id": "BTT_05", "variant_instance_id": "BTT_05_format", "transformation": "article_format", "semantic_equivalence_checked": true, "checked_by": "whitespace_invariant"}
