@@ -1,0 +1,4 @@
+{"instance_id": "FCO_01", "paraphrase": "FrontierCO tests a traveling-salesperson instance with as many as ten million vertices.", "checked_by": "Codex (AI only)", "semantic_equivalence_checked": true}
+{"instance_id": "FCO_02", "paraphrase": "For LEHD on FrontierCO TSP, the reported gap on hard instances substantially exceeds the gap on easy instances.", "checked_by": "Codex (AI only)", "semantic_equivalence_checked": true}
+{"instance_id": "FCO_03", "paraphrase": "On FrontierCO’s largest TSP instance, LEHD fails to produce a solution before the 60-minute cutoff.", "checked_by": "Codex (AI only)", "semantic_equivalence_checked": true}
+{"instance_id": "FCO_04", "paraphrase": "On FrontierCO’s easy maximum independent set benchmark, Self-Refine performs better than KaMIS.", "checked_by": "Codex (AI only)", "semantic_equivalence_checked": true}

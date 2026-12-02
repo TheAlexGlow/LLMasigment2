@@ -1,0 +1,8 @@
+{"source_instance_id": "FCO_01", "variant_instance_id": "FCO_01_paraphrase", "transformation": "claim_paraphrase", "semantic_equivalence_checked": true, "checked_by": "Codex (AI only)"}
+{"source_instance_id": "FCO_01", "variant_instance_id": "FCO_01_format", "transformation": "article_format", "semantic_equivalence_checked": true, "checked_by": "whitespace_invariant"}
+{"source_instance_id": "FCO_02", "variant_instance_id": "FCO_02_paraphrase", "transformation": "claim_paraphrase", "semantic_equivalence_checked": true, "checked_by": "Codex (AI only)"}
+{"source_instance_id": "FCO_02", "variant_instance_id": "FCO_02_format", "transformation": "article_format", "semantic_equivalence_checked": true, "checked_by": "whitespace_invariant"}
+{"source_instance_id": "FCO_03", "variant_instance_id": "FCO_03_paraphrase", "transformation": "claim_paraphrase", "semantic_equivalence_checked": true, "checked_by": "Codex (AI only)"}
+{"source_instance_id": "FCO_03", "variant_instance_id": "FCO_03_format", "transformation": "article_format", "semantic_equivalence_checked": true, "checked_by": "whitespace_invariant"}
+{"source_instance_id": "FCO_04", "variant_instance_id": "FCO_04_paraphrase", "transformation": "claim_paraphrase", "semantic_equivalence_checked": true, "checked_by": "Codex (AI only)"}
+{"source_instance_id": "FCO_04", "variant_instance_id": "FCO_04_format", "transformation": "article_format", "semantic_equivalence_checked": true, "checked_by": "whitespace_invariant"}

@@ -1,10 +1,14 @@
 import argparse
+from io import BytesIO
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from run import run
 from src.io_utils import ROOT, read_jsonl
+from src.llm import ChatModel
 from src.retrieval import BM25
 from src.validation import prediction, validate
 
@@ -25,6 +29,32 @@ class DemoModel:
 
 
 class PipelineTests(unittest.TestCase):
+    def test_chat_model_constrains_evidence_ids_to_context(self):
+        response = {"choices": [{"message": {"content": '{"predicted_eids":["b003"]}'}}]}
+        log = {"context_ids": ["b003", "b004"], "llm_calls": []}
+        with patch.dict("os.environ", {"SCIAUDIT_MODEL": "test", "SCIAUDIT_JSON_SCHEMA": "1",
+                                       "SCIAUDIT_BASE_URL": "http://127.0.0.1:18080/v1"}, clear=True), \
+             patch("src.llm.urllib.request.urlopen", return_value=BytesIO(json.dumps(response).encode())) as send:
+            result = ChatModel().complete("verification", "Test prompt", log)
+        payload = json.loads(send.call_args.args[0].data)
+        schema = payload["response_format"]["json_schema"]["schema"]
+        self.assertNotIn("instance_id", schema["properties"])
+        self.assertEqual(schema["properties"]["predicted_eids"]["items"]["enum"], log["context_ids"])
+        self.assertEqual(result["predicted_eids"], ["b003"])
+
+    def test_chat_model_accepts_fenced_json_without_changing_raw_log(self):
+        content = '```json\n{"predicted_eids":["b003","b003"]}\n```'
+        response = {"choices": [{"message": {"content": content}}]}
+        log = {"llm_calls": []}
+        with patch.dict("os.environ", {"SCIAUDIT_MODEL": "test", "SCIAUDIT_BASE_URL": "http://127.0.0.1:18080/v1"},
+                        clear=True), \
+             patch("src.llm.urllib.request.urlopen", return_value=BytesIO(json.dumps(response).encode())) as send:
+            result = ChatModel().complete("baseline", "Test prompt", log)
+        self.assertNotIn("response_format", json.loads(send.call_args.args[0].data))
+        self.assertEqual(result["predicted_eids"], ["b003"])
+        self.assertEqual(log["llm_calls"][0]["raw_response"], content)
+        self.assertEqual(log["llm_calls"][0]["duplicate_evidence_ids_removed"], 1)
+
     def execute(self, mode, no_self_check=False):
         with TemporaryDirectory() as directory:
             output = Path(directory) / "output.jsonl"

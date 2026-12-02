@@ -1,22 +1,28 @@
 # SciAudit
 
-Проверка научных утверждений по полному тексту статьи. Сравниваются ручная разметка, однопроходная LLM и агент, который находит фрагменты с помощью BM25, выносит вердикт и перепроверяет его.
+Проверка научных утверждений по полному тексту статьи: сравнение однопроходной модели и агента с поиском BM25 и отдельной перепроверкой. Статьи: FrontierCO и Compute Better Spent.
 
-Для настройки используется FrontierCO (ICLR 2026), для отложенной оценки — Compute Better Spent (ICML 2024).
+## Модель и baseline
+
+Baseline и агент используют одну модель — [Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF), версию с 3 млрд параметров в 4-битной квантизации GGUF (`Q4_K_M`). Модель работала локально на CPU через `llama.cpp` (`b12864`).
+
+Baseline делает один запрос на утверждение и сразу возвращает вердикт и ID подтверждающих фрагментов по JSON-схеме. Если полный текст превышает лимит в 4 500 символов, BM25 отбирает до 20 блоков. В обоих методах температура равна 0. [Точные настройки прогона](experiments/run_config.json).
+
+## Результаты
+
+Получено прогнозов: baseline 12/12, agent 12/12, robustness 16/16. Сравнение по 12 общим утверждениям.
+
+| Набор | Метод | n | Accuracy | Evidence P | Evidence R | Evidence F1 |
+|---|---|---:|---:|---:|---:|---:|
+| All | baseline | 12 | 66.7% (8/12) | 16.3% (8/49) | 66.7% (8/12) | 26.2% (16/61) |
+| All | agent | 12 | 50.0% (6/12) | 20.5% (9/44) | 75.0% (9/12) | 32.1% (18/56) |
+| FrontierCO | baseline | 6 | 33.3% (2/6) | 14.3% (4/28) | 66.7% (4/6) | 23.5% (8/34) |
+| FrontierCO | agent | 6 | 16.7% (1/6) | 21.7% (5/23) | 83.3% (5/6) | 34.5% (10/29) |
+| BTT | baseline | 6 | 100.0% (6/6) | 19.0% (4/21) | 66.7% (4/6) | 29.6% (8/27) |
+| BTT | agent | 6 | 83.3% (5/6) | 19.0% (4/21) | 66.7% (4/6) | 29.6% (8/27) |
+
+Эталон составлен Codex по исходным статьям. Это пилотная оценка без независимой человеческой разметки. Подробности, ошибки и устойчивость — в [отчёте](reports/report.md).
 
 ## Запуск
 
-Нужен Python 3.11+. Для обращения к модели задайте `SCIAUDIT_MODEL` и `SCIAUDIT_API_KEY` (или `OPENAI_API_KEY`). Для прогона на двух статьях нужны обе папки в `data/contributions/` и модуль `src/self_check.py`.
-
-```bash
-python -m pip install -r requirements.txt
-python scripts/prepare_paper.py --paper frontierco --download
-python scripts/prepare_paper.py --paper btt --download
-python scripts/assemble_inputs.py
-python run.py --method baseline --input data/submission/inputs.jsonl --output outputs/llm_raw.jsonl
-python run.py --method agent --input data/submission/inputs.jsonl --output outputs/agent_raw.jsonl
-```
-
-Прогнозы сохраняются в `outputs/`, промежуточные шаги — в `logs/`. Метрики считает `scripts/score.py`. Постановка задачи и протокол сравнения описаны в [отчёте](reports/report.md).
-
-Тесты запускаются командой `python -m unittest discover -s tests -v`.
+Python 3.11+, зависимости из `requirements.txt`. Для локального сервера задайте `SCIAUDIT_BASE_URL`, `SCIAUDIT_MODEL`, `SCIAUDIT_TEMPERATURE=0` и `SCIAUDIT_JSON_SCHEMA=1`. Подготовьте обе статьи через `scripts/prepare_paper.py`, затем запустите `scripts/assemble_inputs.py`. Команды и результаты сохранены в `experiments/` после применения обоих патчей.

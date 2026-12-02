@@ -1,0 +1,21 @@
+{
+  "model": "qwen2.5-3b-instruct",
+  "endpoint": "http://127.0.0.1:18080/v1",
+  "runtime": "llama.cpp b12864 CPU",
+  "base_commit": "fb7f40057b7ba02c3300966240656d10b49d9f6d",
+  "context_chars": 4500,
+  "top_k": 20,
+  "temperature": 0,
+  "structured_output": true,
+  "code_sha256": {
+    "src/llm.py": "6517511bbe0472fd6efd224dba093e2febff262ff01b69dd5b705c0c3791bdec",
+    "src/agent.py": "b702f4a1f003cbeb96c73d01ed35024be1b2a51a17fb0738a0dee90db19ae446",
+    "src/baseline.py": "a19b87512084438c42355df8564ec34f1281e4e89d81572505cfd958bb0fd002",
+    "src/retrieval.py": "43b5a5bf7a87169cfe59c7e51b1de7c056bcd698fcfa5b47b95f9e2f1a65e38c",
+    "src/self_check.py": "812746f1f2a15ef7cedc05a80a9c59742358f46591afef0dbbbbd9bdd912a972"
+  },
+  "pdf_sha256": {
+    "frontierco": "04c42bfc3d0e23286bc2c455f92a8bf730d69b58c719b9d94542b70fbcb1812c",
+    "btt": "fcdbb3476835fca7f9c909508af3c41de49cfae7c14886126610acbf7b8f3e43"
+  }
+}

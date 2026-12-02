@@ -1,0 +1,1167 @@
+{
+  "coverage": {
+    "baseline": 12,
+    "agent": 12,
+    "robustness": 16
+  },
+  "metrics": {
+    "All": {
+      "baseline": {
+        "n": 12,
+        "accuracy": {
+          "numerator": 8,
+          "denominator": 12,
+          "value": 0.6666666666666666
+        },
+        "evidence_precision_micro": {
+          "numerator": 8,
+          "denominator": 49,
+          "value": 0.16326530612244897
+        },
+        "evidence_recall_micro": {
+          "numerator": 8,
+          "denominator": 12,
+          "value": 0.6666666666666666
+        },
+        "evidence_f1_micro": {
+          "numerator": 16,
+          "denominator": 61,
+          "value": 0.26229508196721313
+        },
+        "evidence_exact_match": {
+          "numerator": 0,
+          "denominator": 12,
+          "value": 0.0
+        },
+        "macro_f1_gold_classes": 0.8,
+        "gold_distribution": {
+          "warranted": 12
+        },
+        "confusion": {
+          "warranted -> insufficient": 1,
+          "warranted -> overclaimed": 3,
+          "warranted -> warranted": 8
+        },
+        "cases_for_review": [
+          {
+            "instance_id": "FCO_01",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [
+              "p001b006"
+            ],
+            "extra_ids": [
+              "p002b003",
+              "p002b006"
+            ]
+          },
+          {
+            "instance_id": "FCO_02",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p025b002"
+            ]
+          },
+          {
+            "instance_id": "FCO_03",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "insufficient",
+            "missing_ids": [],
+            "extra_ids": [
+              "p005b007",
+              "p019b010",
+              "p020b009",
+              "p020b010",
+              "p021b009",
+              "p022b003",
+              "p025b009"
+            ]
+          },
+          {
+            "instance_id": "FCO_04",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p022b005"
+            ],
+            "extra_ids": [
+              "p007b003",
+              "p008t002",
+              "p017b009"
+            ]
+          },
+          {
+            "instance_id": "FCO_05",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p005b002",
+              "p005b007",
+              "p008b004",
+              "p008b008",
+              "p013b004",
+              "p021b009",
+              "p025b002",
+              "p025b011"
+            ]
+          },
+          {
+            "instance_id": "FCO_06",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p008b010",
+              "p009b003",
+              "p009f003"
+            ]
+          },
+          {
+            "instance_id": "BTT_01",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p001b002",
+              "p014b003"
+            ]
+          },
+          {
+            "instance_id": "BTT_02",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p009b005"
+            ],
+            "extra_ids": [
+              "p001b003",
+              "p008b011",
+              "p008f007",
+              "p009b002",
+              "p009f008"
+            ]
+          },
+          {
+            "instance_id": "BTT_03",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p008b010"
+            ],
+            "extra_ids": [
+              "p008b008",
+              "p008f007",
+              "p011b008"
+            ]
+          },
+          {
+            "instance_id": "BTT_04",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p009b004",
+              "p009b005",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_05",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p009b004",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_06",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p014b002",
+              "p014b003"
+            ]
+          }
+        ]
+      },
+      "agent": {
+        "n": 12,
+        "accuracy": {
+          "numerator": 6,
+          "denominator": 12,
+          "value": 0.5
+        },
+        "evidence_precision_micro": {
+          "numerator": 9,
+          "denominator": 44,
+          "value": 0.20454545454545456
+        },
+        "evidence_recall_micro": {
+          "numerator": 9,
+          "denominator": 12,
+          "value": 0.75
+        },
+        "evidence_f1_micro": {
+          "numerator": 18,
+          "denominator": 56,
+          "value": 0.32142857142857145
+        },
+        "evidence_exact_match": {
+          "numerator": 0,
+          "denominator": 12,
+          "value": 0.0
+        },
+        "macro_f1_gold_classes": 0.6666666666666666,
+        "gold_distribution": {
+          "warranted": 12
+        },
+        "confusion": {
+          "warranted -> overclaimed": 6,
+          "warranted -> warranted": 6
+        },
+        "cases_for_review": [
+          {
+            "instance_id": "FCO_01",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p002b003",
+              "p024b011"
+            ]
+          },
+          {
+            "instance_id": "FCO_02",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p025b002"
+            ]
+          },
+          {
+            "instance_id": "FCO_03",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p025b009"
+            ]
+          },
+          {
+            "instance_id": "FCO_04",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [
+              "p022b005"
+            ],
+            "extra_ids": [
+              "p007b003",
+              "p008t002",
+              "p017b009"
+            ]
+          },
+          {
+            "instance_id": "FCO_05",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p005b002",
+              "p005b007",
+              "p008b004",
+              "p008b008",
+              "p013b004",
+              "p021b009",
+              "p025b011"
+            ]
+          },
+          {
+            "instance_id": "FCO_06",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p003b007",
+              "p008b010",
+              "p009b003",
+              "p009f003"
+            ]
+          },
+          {
+            "instance_id": "BTT_01",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p002b006"
+            ],
+            "extra_ids": [
+              "p001b002",
+              "p014b003"
+            ]
+          },
+          {
+            "instance_id": "BTT_02",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p009b005"
+            ],
+            "extra_ids": [
+              "p001b003",
+              "p008b011",
+              "p008f007",
+              "p009b002",
+              "p009f008",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_03",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p008b007",
+              "p008f007"
+            ]
+          },
+          {
+            "instance_id": "BTT_04",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p009b004",
+              "p009b005",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_05",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p009b004",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_06",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p013b004",
+              "p014b003"
+            ]
+          }
+        ],
+        "retrieval_recall_at_5": {
+          "numerator": 11,
+          "denominator": 12,
+          "value": 0.9166666666666666
+        }
+      }
+    },
+    "FrontierCO": {
+      "baseline": {
+        "n": 6,
+        "accuracy": {
+          "numerator": 2,
+          "denominator": 6,
+          "value": 0.3333333333333333
+        },
+        "evidence_precision_micro": {
+          "numerator": 4,
+          "denominator": 28,
+          "value": 0.14285714285714285
+        },
+        "evidence_recall_micro": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666
+        },
+        "evidence_f1_micro": {
+          "numerator": 8,
+          "denominator": 34,
+          "value": 0.23529411764705882
+        },
+        "evidence_exact_match": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0
+        },
+        "macro_f1_gold_classes": 0.5,
+        "gold_distribution": {
+          "warranted": 6
+        },
+        "confusion": {
+          "warranted -> insufficient": 1,
+          "warranted -> overclaimed": 3,
+          "warranted -> warranted": 2
+        },
+        "cases_for_review": [
+          {
+            "instance_id": "FCO_01",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [
+              "p001b006"
+            ],
+            "extra_ids": [
+              "p002b003",
+              "p002b006"
+            ]
+          },
+          {
+            "instance_id": "FCO_02",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p025b002"
+            ]
+          },
+          {
+            "instance_id": "FCO_03",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "insufficient",
+            "missing_ids": [],
+            "extra_ids": [
+              "p005b007",
+              "p019b010",
+              "p020b009",
+              "p020b010",
+              "p021b009",
+              "p022b003",
+              "p025b009"
+            ]
+          },
+          {
+            "instance_id": "FCO_04",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p022b005"
+            ],
+            "extra_ids": [
+              "p007b003",
+              "p008t002",
+              "p017b009"
+            ]
+          },
+          {
+            "instance_id": "FCO_05",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p005b002",
+              "p005b007",
+              "p008b004",
+              "p008b008",
+              "p013b004",
+              "p021b009",
+              "p025b002",
+              "p025b011"
+            ]
+          },
+          {
+            "instance_id": "FCO_06",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p008b010",
+              "p009b003",
+              "p009f003"
+            ]
+          }
+        ]
+      },
+      "agent": {
+        "n": 6,
+        "accuracy": {
+          "numerator": 1,
+          "denominator": 6,
+          "value": 0.16666666666666666
+        },
+        "evidence_precision_micro": {
+          "numerator": 5,
+          "denominator": 23,
+          "value": 0.21739130434782608
+        },
+        "evidence_recall_micro": {
+          "numerator": 5,
+          "denominator": 6,
+          "value": 0.8333333333333334
+        },
+        "evidence_f1_micro": {
+          "numerator": 10,
+          "denominator": 29,
+          "value": 0.3448275862068966
+        },
+        "evidence_exact_match": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0
+        },
+        "macro_f1_gold_classes": 0.2857142857142857,
+        "gold_distribution": {
+          "warranted": 6
+        },
+        "confusion": {
+          "warranted -> overclaimed": 5,
+          "warranted -> warranted": 1
+        },
+        "cases_for_review": [
+          {
+            "instance_id": "FCO_01",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p002b003",
+              "p024b011"
+            ]
+          },
+          {
+            "instance_id": "FCO_02",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p025b002"
+            ]
+          },
+          {
+            "instance_id": "FCO_03",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p025b009"
+            ]
+          },
+          {
+            "instance_id": "FCO_04",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [
+              "p022b005"
+            ],
+            "extra_ids": [
+              "p007b003",
+              "p008t002",
+              "p017b009"
+            ]
+          },
+          {
+            "instance_id": "FCO_05",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p005b002",
+              "p005b007",
+              "p008b004",
+              "p008b008",
+              "p013b004",
+              "p021b009",
+              "p025b011"
+            ]
+          },
+          {
+            "instance_id": "FCO_06",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p003b007",
+              "p008b010",
+              "p009b003",
+              "p009f003"
+            ]
+          }
+        ],
+        "retrieval_recall_at_5": {
+          "numerator": 5,
+          "denominator": 6,
+          "value": 0.8333333333333334
+        }
+      }
+    },
+    "BTT": {
+      "baseline": {
+        "n": 6,
+        "accuracy": {
+          "numerator": 6,
+          "denominator": 6,
+          "value": 1.0
+        },
+        "evidence_precision_micro": {
+          "numerator": 4,
+          "denominator": 21,
+          "value": 0.19047619047619047
+        },
+        "evidence_recall_micro": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666
+        },
+        "evidence_f1_micro": {
+          "numerator": 8,
+          "denominator": 27,
+          "value": 0.2962962962962963
+        },
+        "evidence_exact_match": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0
+        },
+        "macro_f1_gold_classes": 1.0,
+        "gold_distribution": {
+          "warranted": 6
+        },
+        "confusion": {
+          "warranted -> warranted": 6
+        },
+        "cases_for_review": [
+          {
+            "instance_id": "BTT_01",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p001b002",
+              "p014b003"
+            ]
+          },
+          {
+            "instance_id": "BTT_02",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p009b005"
+            ],
+            "extra_ids": [
+              "p001b003",
+              "p008b011",
+              "p008f007",
+              "p009b002",
+              "p009f008"
+            ]
+          },
+          {
+            "instance_id": "BTT_03",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p008b010"
+            ],
+            "extra_ids": [
+              "p008b008",
+              "p008f007",
+              "p011b008"
+            ]
+          },
+          {
+            "instance_id": "BTT_04",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p009b004",
+              "p009b005",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_05",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p009b004",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_06",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p014b002",
+              "p014b003"
+            ]
+          }
+        ]
+      },
+      "agent": {
+        "n": 6,
+        "accuracy": {
+          "numerator": 5,
+          "denominator": 6,
+          "value": 0.8333333333333334
+        },
+        "evidence_precision_micro": {
+          "numerator": 4,
+          "denominator": 21,
+          "value": 0.19047619047619047
+        },
+        "evidence_recall_micro": {
+          "numerator": 4,
+          "denominator": 6,
+          "value": 0.6666666666666666
+        },
+        "evidence_f1_micro": {
+          "numerator": 8,
+          "denominator": 27,
+          "value": 0.2962962962962963
+        },
+        "evidence_exact_match": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0
+        },
+        "macro_f1_gold_classes": 0.9090909090909091,
+        "gold_distribution": {
+          "warranted": 6
+        },
+        "confusion": {
+          "warranted -> overclaimed": 1,
+          "warranted -> warranted": 5
+        },
+        "cases_for_review": [
+          {
+            "instance_id": "BTT_01",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p002b006"
+            ],
+            "extra_ids": [
+              "p001b002",
+              "p014b003"
+            ]
+          },
+          {
+            "instance_id": "BTT_02",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [
+              "p009b005"
+            ],
+            "extra_ids": [
+              "p001b003",
+              "p008b011",
+              "p008f007",
+              "p009b002",
+              "p009f008",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_03",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p008b007",
+              "p008f007"
+            ]
+          },
+          {
+            "instance_id": "BTT_04",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "overclaimed",
+            "missing_ids": [],
+            "extra_ids": [
+              "p009b004",
+              "p009b005",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_05",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p009b004",
+              "p009f009"
+            ]
+          },
+          {
+            "instance_id": "BTT_06",
+            "gold_verdict": "warranted",
+            "predicted_verdict": "warranted",
+            "missing_ids": [],
+            "extra_ids": [
+              "p013b004",
+              "p014b003"
+            ]
+          }
+        ],
+        "retrieval_recall_at_5": {
+          "numerator": 6,
+          "denominator": 6,
+          "value": 1.0
+        }
+      }
+    }
+  },
+  "robustness": {
+    "claim_paraphrase": {
+      "cases": [
+        {
+          "instance_id": "FCO_01",
+          "variant": "FCO_01_paraphrase",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "insufficient",
+          "original_evidence": [
+            "p002b003",
+            "p001b006",
+            "p024b011"
+          ],
+          "variant_evidence": [
+            "p021b010",
+            "p002b008"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "FCO_02",
+          "variant": "FCO_02_paraphrase",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "overclaimed",
+          "original_evidence": [
+            "p006b010",
+            "p025b002"
+          ],
+          "variant_evidence": [
+            "p006b010",
+            "p008b005",
+            "p019b004",
+            "p020b010",
+            "p020b005"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "FCO_03",
+          "variant": "FCO_03_paraphrase",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "overclaimed",
+          "original_evidence": [
+            "p007b003",
+            "p025b009"
+          ],
+          "variant_evidence": [
+            "p022b003"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "FCO_04",
+          "variant": "FCO_04_paraphrase",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "warranted",
+          "original_evidence": [
+            "p007b003",
+            "p017b009",
+            "p008t002"
+          ],
+          "variant_evidence": [
+            "p008t002",
+            "p022b005"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "BTT_01",
+          "variant": "BTT_01_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_evidence": [
+            "p001b002",
+            "p014b003"
+          ],
+          "variant_evidence": [
+            "p002b006",
+            "p013b003",
+            "p014b003"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "BTT_02",
+          "variant": "BTT_02_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_evidence": [
+            "p009f008",
+            "p009b002",
+            "p001b003",
+            "p008b011",
+            "p008f007",
+            "p009f009"
+          ],
+          "variant_evidence": [
+            "p009f008",
+            "p009b002",
+            "p001b003",
+            "p008b011",
+            "p008b008"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "BTT_03",
+          "variant": "BTT_03_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "overclaimed",
+          "original_evidence": [
+            "p008f007",
+            "p008b007",
+            "p008b010"
+          ],
+          "variant_evidence": [
+            "p008f007",
+            "p008b010"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "BTT_05",
+          "variant": "BTT_05_paraphrase",
+          "original_verdict": "warranted",
+          "variant_verdict": "overclaimed",
+          "original_evidence": [
+            "p009b006",
+            "p009f009",
+            "p009b004"
+          ],
+          "variant_evidence": [
+            "p009b006",
+            "p009b004",
+            "p009b005"
+          ],
+          "reference_verdict": "warranted"
+        }
+      ],
+      "verdict_stability": {
+        "numerator": 4,
+        "denominator": 8,
+        "value": 0.5
+      },
+      "evidence_stability": {
+        "numerator": 0,
+        "denominator": 8,
+        "value": 0.0
+      },
+      "accuracy_original": {
+        "numerator": 4,
+        "denominator": 8,
+        "value": 0.5
+      },
+      "accuracy_variant": {
+        "numerator": 3,
+        "denominator": 8,
+        "value": 0.375
+      }
+    },
+    "article_format": {
+      "cases": [
+        {
+          "instance_id": "FCO_01",
+          "variant": "FCO_01_format",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "overclaimed",
+          "original_evidence": [
+            "p002b003",
+            "p001b006",
+            "p024b011"
+          ],
+          "variant_evidence": [
+            "p002b003",
+            "p001b006",
+            "p024b011"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "FCO_02",
+          "variant": "FCO_02_format",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "overclaimed",
+          "original_evidence": [
+            "p006b010",
+            "p025b002"
+          ],
+          "variant_evidence": [
+            "p006b010"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "FCO_03",
+          "variant": "FCO_03_format",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "overclaimed",
+          "original_evidence": [
+            "p007b003",
+            "p025b009"
+          ],
+          "variant_evidence": [
+            "p007b003",
+            "p025b009"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "FCO_04",
+          "variant": "FCO_04_format",
+          "original_verdict": "overclaimed",
+          "variant_verdict": "insufficient",
+          "original_evidence": [
+            "p007b003",
+            "p017b009",
+            "p008t002"
+          ],
+          "variant_evidence": [
+            "p007b003",
+            "p008t002",
+            "p008b005"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "BTT_01",
+          "variant": "BTT_01_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_evidence": [
+            "p001b002",
+            "p014b003"
+          ],
+          "variant_evidence": [
+            "p004b001",
+            "p001b002"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "BTT_02",
+          "variant": "BTT_02_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_evidence": [
+            "p009f008",
+            "p009b002",
+            "p001b003",
+            "p008b011",
+            "p008f007",
+            "p009f009"
+          ],
+          "variant_evidence": [
+            "p009f008",
+            "p009b002",
+            "p001b003",
+            "p008b011",
+            "p008b008",
+            "p008f007",
+            "p009f009"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "BTT_03",
+          "variant": "BTT_03_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_evidence": [
+            "p008f007",
+            "p008b007",
+            "p008b010"
+          ],
+          "variant_evidence": [
+            "p008f007",
+            "p008b010"
+          ],
+          "reference_verdict": "warranted"
+        },
+        {
+          "instance_id": "BTT_05",
+          "variant": "BTT_05_format",
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_evidence": [
+            "p009b006",
+            "p009f009",
+            "p009b004"
+          ],
+          "variant_evidence": [
+            "p009f009",
+            "p009b006",
+            "p009b004"
+          ],
+          "reference_verdict": "warranted"
+        }
+      ],
+      "verdict_stability": {
+        "numerator": 7,
+        "denominator": 8,
+        "value": 0.875
+      },
+      "evidence_stability": {
+        "numerator": 3,
+        "denominator": 8,
+        "value": 0.375
+      },
+      "accuracy_original": {
+        "numerator": 4,
+        "denominator": 8,
+        "value": 0.5
+      },
+      "accuracy_variant": {
+        "numerator": 4,
+        "denominator": 8,
+        "value": 0.5
+      }
+    }
+  },
+  "usage": {
+    "baseline": {
+      "requests": 12,
+      "requests_with_usage": 12,
+      "prompt_tokens": 17466,
+      "completion_tokens": 1577,
+      "failed_attempts": 0
+    },
+    "agent": {
+      "requests": 24,
+      "requests_with_usage": 24,
+      "prompt_tokens": 37886,
+      "completion_tokens": 3346,
+      "failed_attempts": 0
+    },
+    "robustness": {
+      "requests": 34,
+      "requests_with_usage": 34,
+      "prompt_tokens": 55953,
+      "completion_tokens": 3937,
+      "failed_attempts": 2
+    }
+  },
+  "reference_provenance": "Codex source assessment; no human annotation or review"
+}

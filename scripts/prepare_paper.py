@@ -63,7 +63,9 @@ def main():
     }
     section = "Front matter"
     for page_number, page in enumerate(reader.pages, 1):
-        content = page.extract_text(extraction_mode="layout")
+        # BTT's PDF stores the two columns in reading order. Layout mode
+        # instead joins both columns on the same line and mixes the evidence.
+        content = page.extract_text() if args.paper == "btt" else page.extract_text(extraction_mode="layout")
         blocks, section = page_blocks(content, page_number, section)
         if not blocks:
             raise ValueError(f"Page {page_number} has no extractable text. Inspect the PDF and supply OCR.")
