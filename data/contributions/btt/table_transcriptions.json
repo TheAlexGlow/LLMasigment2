@@ -1,0 +1,26 @@
+[
+  {
+    "bid": "p008f007",
+    "page": 8,
+    "kind": "caption",
+    "section": "5.1 Weight normalization",
+    "label": "Figure 7",
+    "text": "GPT-2 with BTT. Panel a plots final-layer activation RMS versus training steps with and without weight normalization. Normalized RMS remains around 1 while the unnormalized curve rises. Panel b reports validation loss. The normalized model reaches lower loss."
+  },
+  {
+    "bid": "p009f008",
+    "page": 9,
+    "kind": "caption",
+    "section": "5.2 Vision Transformers",
+    "label": "Figure 8",
+    "text": "ImageNet validation error versus training FLOPs for ViTs, patch size 32 and 300 training epochs. Curves cover dense, BTT with ranks 1 and 2, and Monarch with 4 and 16 blocks. The marked comparison reports about 3.8× fewer FLOPs to match dense ViT-S/32 performance."
+  },
+  {
+    "bid": "p009f009",
+    "page": 9,
+    "kind": "caption",
+    "section": "5.3 GPT-2 on OpenWebText",
+    "label": "Figure 9",
+    "text": "GPT-2 validation loss versus training FLOPs. Panel a includes language-model head FLOPs and shows BTT compute-efficiency gains. Panel b excludes head FLOPs and shows similar compute efficiency for BTT and dense models."
+  }
+]
