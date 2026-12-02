@@ -1,0 +1,26 @@
+[
+  {
+    "bid": "p008t002",
+    "page": 8,
+    "kind": "table",
+    "section": "4 Results",
+    "label": "Table 2",
+    "text": "Average primal gap across the eight benchmark problems, lower is better. Columns are all, easy, hard. FunSearch: 20.35%, 10.05%, 30.65%. Self-Refine: 15.11%, 8.18%, 22.03%. ReEvo: 13.25%, 7.25%, 19.25%."
+  },
+  {
+    "bid": "p008t003",
+    "page": 8,
+    "kind": "table",
+    "section": "5.1 Neural module ablation",
+    "label": "Table 3",
+    "text": "Gap, lower is better. TSP-Easy: LKH-3 0.03%, 2-OPT 20.09%, DIFUSCO 4.19%. CFLP-Easy: Gurobi 0.00%, SCIP 6.50%, GCNN 3.22%."
+  },
+  {
+    "bid": "p009f003",
+    "page": 9,
+    "kind": "caption",
+    "section": "5.2 Global structure",
+    "label": "Figure 3",
+    "text": "Vertical axis: validation F1 for supervised prediction of Steiner nodes. Horizontal axis: training iterations. The curve for Euclidean instances rises over training. The curve for non-Euclidean instances remains roughly flat. Chart reading is qualitative."
+  }
+]
